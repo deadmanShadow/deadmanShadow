@@ -8,8 +8,8 @@
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <i>"Go confidently in the direction of your dreams. Live the life you've imagined."</i><br>
-  <b>— Arnold Schwarzenegger</b>
+  <i>"Any thought that is passed on to the subconscious often enough and convincingly enough is finally accepted."</i><br>
+  <b>— Robert Collier</b>
 </p>
 <!--END_SECTION:quote-->
 
