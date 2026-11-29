@@ -8,8 +8,8 @@
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <i>"Any thought that is passed on to the subconscious often enough and convincingly enough is finally accepted."</i><br>
-  <b>— Robert Collier</b>
+  <i>"No grand idea was ever born in a conference, but a lot of foolish ideas have died there."</i><br>
+  <b>— F. Scott Fitzgerald</b>
 </p>
 <!--END_SECTION:quote-->
 
