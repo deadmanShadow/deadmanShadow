@@ -8,8 +8,8 @@
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <i>"No grand idea was ever born in a conference, but a lot of foolish ideas have died there."</i><br>
-  <b>— F. Scott Fitzgerald</b>
+  <i>"A person who does not read is no better than one cannot read."</i><br>
+  <b>— Earl Nightingale</b>
 </p>
 <!--END_SECTION:quote-->
 
