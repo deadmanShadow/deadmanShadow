@@ -8,8 +8,8 @@
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <i>"A person who does not read is no better than one cannot read."</i><br>
-  <b>— Earl Nightingale</b>
+  <i>"It is better to offer no excuse than a bad one."</i><br>
+  <b>— George Washington</b>
 </p>
 <!--END_SECTION:quote-->
 
