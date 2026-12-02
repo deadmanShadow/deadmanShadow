@@ -8,8 +8,8 @@
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <i>"It is better to offer no excuse than a bad one."</i><br>
-  <b>— George Washington</b>
+  <i>"Learn from the mistakes of others. You can't live long enough to make them all yourself."</i><br>
+  <b>— Eleanor Roosevelt</b>
 </p>
 <!--END_SECTION:quote-->
 
